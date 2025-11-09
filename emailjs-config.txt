@@ -1,0 +1,52 @@
+===============================================
+EmailJS Configuration - Quick Reference
+===============================================
+
+After setting up EmailJS (see EMAILJS_SETUP.md for detailed instructions),
+update these values in your index.html file:
+
+1. PUBLIC KEY (Line ~1929):
+   Replace: "YOUR_PUBLIC_KEY"
+   With: Your EmailJS public key from Account → General
+   Example: "abcD1efGH2ijK3lmN"
+
+2. SERVICE ID (Line ~1965):
+   Replace: "YOUR_SERVICE_ID"
+   With: Your EmailJS service ID from Email Services
+   Example: "service_abc1234"
+
+3. TEMPLATE ID (Line ~1965):
+   Replace: "YOUR_TEMPLATE_ID"
+   With: Your EmailJS template ID from Email Templates
+   Example: "template_xyz5678"
+
+===============================================
+Email Template Variables (already configured):
+===============================================
+
+{{from_name}}     - Sender's name
+{{from_email}}    - Sender's email
+{{subject}}       - Email subject
+{{message}}       - Email message
+{{to_email}}      - Your email (avinashk17avi@gmail.com)
+{{reply_to}}      - Reply-to address
+
+===============================================
+Quick Setup Steps:
+===============================================
+
+1. Create account at emailjs.com
+2. Add email service (Gmail recommended)
+3. Create email template with variables above
+4. Copy Public Key, Service ID, and Template ID
+5. Replace placeholders in index.html
+6. Test the contact form!
+
+===============================================
+Your Receiving Email:
+===============================================
+
+avinashk17avi@gmail.com
+
+===============================================
+

@@ -1,0 +1,125 @@
+<!--
+  EmailJS Email Template Sample
+  Copy and paste this into your EmailJS template editor
+  Go to: https://dashboard.emailjs.com/admin/templates
+-->
+
+<!-- SUBJECT LINE -->
+New Portfolio Message from {{from_name}} - {{subject}}
+
+<!-- EMAIL BODY (Use plain text or HTML format) -->
+
+<!-- Plain Text Version: -->
+Hello Avinash, You have received a new message from your portfolio contact form.
+----------------------------------- Contact Details: ----------------------------------- Name:
+{{from_name}} Email: {{from_email}} Subject: {{subject}} -----------------------------------
+Message: ----------------------------------- {{message}} ----------------------------------- This
+message was sent from your portfolio website (avinash_portfolio). You can reply directly to this
+email to respond to {{from_name}}. Best regards, Your Portfolio Contact Form
+-----------------------------------
+
+<!-- HTML Version (Better formatting): -->
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        color: #333;
+      }
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 8px;
+      }
+      .header {
+        background: linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%);
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border-radius: 8px 8px 0 0;
+      }
+      .content {
+        background: white;
+        padding: 20px;
+        border-radius: 0 0 8px 8px;
+      }
+      .info-row {
+        padding: 10px;
+        border-bottom: 1px solid #eee;
+      }
+      .info-label {
+        font-weight: bold;
+        color: #06b6d4;
+        display: inline-block;
+        width: 80px;
+      }
+      .message-box {
+        background: #f8fafc;
+        padding: 15px;
+        border-left: 4px solid #06b6d4;
+        margin: 15px 0;
+        border-radius: 4px;
+      }
+      .footer {
+        text-align: center;
+        margin-top: 20px;
+        color: #6b7280;
+        font-size: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h2>📧 New Portfolio Message</h2>
+      </div>
+      <div class="content">
+        <p>Hi Avinash,</p>
+        <p>You have received a new message from your portfolio contact form.</p>
+
+        <div class="info-row">
+          <span class="info-label">From:</span>
+          <span>{{from_name}}</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Email:</span>
+          <span><a href="mailto:{{from_email}}">{{from_email}}</a></span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-label">Subject:</span>
+          <span>{{subject}}</span>
+        </div>
+
+        <div class="message-box">
+          <h4>Message:</h4>
+          <p>{{message}}</p>
+        </div>
+
+        <p style="margin-top: 20px">
+          <strong>Reply:</strong> You can reply directly to this email to respond to {{from_name}}.
+        </p>
+      </div>
+      <div class="footer">
+        <p>This message was sent from your portfolio website contact form.</p>
+        <p>© 2024 Avinash K - Full-Stack Web Developer</p>
+      </div>
+    </div>
+  </body>
+</html>
+
+<!--
+  IMPORTANT SETTINGS IN EMAILJS DASHBOARD:
+  
+  1. To Email: avinashk17avi@gmail.com (or use {{to_email}})
+  2. From Name: Portfolio Contact Form
+  3. Reply To: {{reply_to}} or {{from_email}}
+  4. Subject: New Portfolio Message from {{from_name}} - {{subject}}
+  
+  Save the template and note your Template ID!
+-->
